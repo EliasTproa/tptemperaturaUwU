@@ -1,0 +1,12 @@
+def menu_mn():
+    print("--------------------")
+    print("1)agregar")
+    print("2)calcular promedio")
+    print("3)buscar mayor")
+    print("4)buscar menor")
+    print("5)mostrar temperatura")
+    print("6)contar temperaturas")
+    print("7)ordenar temperaturas")
+    print("8)salir")
+    print("--------------------")
+    return int(input("ingrese una opcion: "))
